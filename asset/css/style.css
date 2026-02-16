@@ -1,0 +1,337 @@
+/* Full redesign — Library-inspired, polished and feminine accents */
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap');
+
+:root{
+  --bg-start: #FADADD;    
+  --bg-end: #f3e9f2;
+  --panel: #ffffff;
+  --shelf: #efe1da;       
+  --navbar-start:  #f77fbb;  
+  --navbar-end:  #f452b9;   
+  --accent:  #FFC0CB;      
+  --accent-2: #F9AFAF;    
+  --text: #2b2b2b;
+  --muted: rgba(43,43,43,0.56);
+  --card-shadow: 0 10px 30px rgba(43,43,43,0.06);
+
+
+   :root {
+  /* Couleurs principales */
+  --rose-light: #FADADD;   /* Rose très clair, doux */
+  --rose: #FF69B4;         /* Rose vif (Hot Pink) */
+  --rose-dark: #C71585;    /* Rose foncé (Medium Violet Red) */
+  --rose-pastel: #FFC0CB;  /* Rose pastel classique */
+  --rose-peach: #F9AFAF;   /* Rose pêche tendre */
+
+  /* Couleurs complémentaires */
+  --white: #FFFFFF;
+  --gray-light: #F2F2F2;
+  --gray-dark: #555555;
+  --black: #000000;
+
+  /* Dégradés utiles */
+  --gradient-rose: linear-gradient(135deg, #FFC0CB, #FF69B4);
+  --gradient-rose-dark: linear-gradient(135deg, #C71585, #FF69B4);
+}
+
+
+
+}
+
+/* Reset / base */
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{
+  font-family:'Montserrat',sans-serif;
+
+   background: linear-gradient(135deg, #f6abd3 0%, #f8f6f4 25%, #f8d4e7 50%, #f2aad5 75%, #f183be 100%);
+
+   /* background: url('https://i.pinimg.com/1200x/45/d0/98/45d098111fd71c9de7eda33f8afde86d.jpg') no-repeat center center;
+  background-size: cover;
+  border-top: 1px solid rgba(212,176,138,0.2);
+  border-bottom: 1px solid rgba(212,176,138,0.2); */
+
+  background-attachment:fixed;
+  background-size:cover;
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  padding:2rem 1rem;
+  min-height:100vh;
+} 
+
+/* Navbar custom overrides */
+.navbar{
+  background: linear-gradient(90deg,var(--navbar-start),var(--navbar-end)) !important;
+  border-radius: .6rem;
+  box-shadow: 0 8px 30px rgba(43,43,43,0.08);
+}
+.navbar .navbar-brand{color: #fff !important;font-weight:800;letter-spacing:.6px}
+.navbar .nav-link{color: rgba(255,255,255,0.95) !important;padding:.55rem .8rem;border-radius:.4rem}
+.navbar .nav-link:hover{color:#fff !important;background:rgba(255,255,255,0.06)}
+.navbar-toggler{border-color:rgba(65, 8, 48, 0.18)}
+.navbar-toggler-icon{filter:invert(1) brightness(1.2)}
+.navbar .dropdown-menu{background:linear-gradient(180deg,rgba(255,255,255,0.98),rgba(250,245,250,0.95));}
+
+.container{max-width:1100px;margin:0 auto;padding:1rem}
+
+/* Header / Title */
+h3{
+  font-family:'Merriweather',serif;
+  font-weight:700;
+  color:var(--accent-2);
+  text-align:center;
+  font-size:1.9rem;
+  margin-bottom:0.9rem;
+  letter-spacing:0.2px;
+}
+
+/* Search bar (keeps your form.d-flex + input.form-control) */
+form.d-flex{display:flex;gap:.6rem;align-items:center;justify-content:center;flex-wrap:wrap;margin:0 auto 1rem;max-width:920px}
+input.form-control[type="search"]{
+  flex:1;min-width:240px;padding:0.95rem 1.05rem;border-radius:12px;border:1px solid rgba(43,43,43,0.06);background:linear-gradient(180deg,#fff,#f8f6f6);box-shadow:var(--card-shadow);color:var(--text);font-size:0.98rem;transition:box-shadow .18s ease,transform .12s ease}
+input.form-control::placeholder{color:rgba(43,43,43,0.42)}
+input.form-control:focus{box-shadow:0 12px 36px rgba(183,107,163,0.12);transform:translateY(-1px)}
+button.btn{border-radius:12px;padding:.6rem 1rem;font-weight:700;display:inline-flex;align-items:center;gap:.6rem}
+.btn-success{background:linear-gradient(180deg,var(--accent),#9b4d8b);border:none;color:#fff;box-shadow:0 8px 26px rgba(183,107,163,0.12)}
+.btn-dark{background:linear-gradient(180deg,#5b4a3f,#3b2f2b);border:none;color:#fff;box-shadow:0 6px 20px rgba(43,43,43,0.08)}
+
+/* Hero / welcome block */
+.hero{display:flex;gap:1.25rem;align-items:center;justify-content:space-between;max-width:1100px;margin:0 auto 1.25rem}
+.bien{flex:1;background:linear-gradient(180deg,rgba(255,255,255,0.98),#fbf5f7);padding:1.4rem;border-radius:14px;box-shadow:var(--card-shadow);border:1px solid rgba(43,43,43,0.02)}
+.para{color:var(--text);text-align:left}
+.para h4{font-family:'Merriweather',serif;margin-bottom:.45rem;color:var(--accent);font-size:1.15rem}
+.bien p{color:var(--muted);line-height:1.55}
+.hero .book-cover{width:170px;flex:0 0 170px}
+.book-cover img{width:100%;border-radius:10px;box-shadow:0 18px 44px rgba(43,43,43,0.06);transition:transform .28s ease,box-shadow .28s ease}
+.book-cover img:hover{transform:translateY(-8px);box-shadow:0 28px 60px rgba(43,43,43,0.08)}
+
+/* Shelf and books listing */
+.meslivres{display:block;margin-top:1rem}
+.shelf{background:linear-gradient(180deg,var(--shelf),#e8d6cc);padding:.6rem;border-radius:10px;margin-bottom:1rem;border:1px solid rgba(43,43,43,0.03)}
+.grid{display:flex;align-items:center;gap:1rem;padding:1rem;margin:0 auto 0.9rem;max-width:920px;background:var(--panel);border-radius:12px;box-shadow:var(--card-shadow);transition:transform .22s ease,box-shadow .22s ease;animation:fadeUp .45s ease both}
+.grid:hover{transform:translateY(-8px);box-shadow:0 26px 60px rgba(43,43,43,0.12)}
+.grid img{width:120px;height:160px;object-fit:cover;border-radius:6px;border:1px solid rgba(43,43,43,0.04)}
+.grid .card-title{font-weight:700;margin-bottom:.2rem;color:var(--accent-2)}
+.grid .card-text{color:var(--muted);margin-bottom:0.25rem}
+.grid .d-flex{margin-left:auto;gap:.6rem}
+.grid .btn{padding:.45rem .6rem;font-size:.95rem;border-radius:8px}
+
+/* Book meta and badges */
+.badge{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#fff;padding:.25rem .45rem;border-radius:999px;font-weight:700;font-size:.78rem}
+
+/* Card animation */
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* Utilities */
+.d-flex{display:flex;align-items:center}
+.card{transition:transform .2s ease-in-out}
+.card:hover{transform:translateY(-6px)}
+.para{font-size:.98rem}
+.moi{margin-top:0}
+
+/* Responsive adjustments */
+@media (max-width:900px){
+  .hero{flex-direction:column;align-items:stretch}
+  .book-cover{align-self:center}
+}
+@media (max-width:700px){
+  .grid{flex-direction:column;align-items:flex-start}
+  .grid .d-flex{margin-left:0;width:100%;justify-content:flex-start}
+  input.form-control[type="search"]{width:100%}
+}
+
+/* Accessibility / focus */
+input.form-control:focus,button.btn:focus{outline:3px solid rgba(183,107,163,0.16);outline-offset:3px}
+
+/* Navbar fixed-top adjustments */
+.navbar.fixed-top {
+  top: 0;
+  z-index: 1030;
+}
+body {
+  padding-top: 80px; /* Adjust for fixed navbar */
+}
+
+/* Hero section */
+.hero-section {
+  margin-top: -80px; /* Compensate for fixed navbar */
+  padding-top: 160px !important;
+}
+
+/* Card hover effects */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* Carousel adjustments */
+.carousel-item img {
+  max-height: 400px;
+  object-fit: cover;
+}
+
+/* Categories cards */
+.card i {
+  color: var(--accent);
+}
+
+/* Books grid */
+#books {
+
+  background: linear-gradient(135deg, #f6abd3 0%, #f8f6f4 25%, #f8d4e7 50%, #f2aad5 75%, #f183be 100%);
+
+  /* background: url('https://i.pinimg.com/1200x/45/d0/98/45d098111fd71c9de7eda33f8afde86d.jpg') no-repeat center center;
+  background-size: cover;
+  border-top: 1px solid rgba(212,176,138,0.2);
+  border-bottom: 1px solid rgba(212,176,138,0.2); */
+}
+#books .card-img-top {
+  transition: transform 0.3s ease;
+}
+#books .card:hover .card-img-top {
+  transform: scale(1.05);
+}
+.non{
+  margin-top:  5ch;
+}
+button{
+  background: linear-gradient(135deg, #f6abd3 0%, #f8f6f4 25%, #f8d4e7 50%, #f2aad5 75%, #f183be 100%);
+}
+.bg-moi{
+ 
+nav{
+ background: #FF0099;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #f977c7, #f340ab);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #e963b6, #ef45ab); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+}
+}
+.text-red{
+  color: #81052e !important;
+}
+nav{
+ background: #FF0099;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #493240, #FF0099);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #493240, #FF0099); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.hero-section {
+  animation: fadeIn 1.5s ease-out;
+}
+
+.hero-section .container > div:first-child {
+  animation: slideInLeft 2s ease-out 0.5s both;
+}
+
+.hero-section .container > div:last-child {
+  animation: slideInRight 2s ease-out 0.5s both;
+}
+
+.hero-section img {
+  transition: transform 0.3s ease;
+}
+
+.hero-section img:hover {
+  transform: scale(1.05);
+}
+
+.btn {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.cursor {
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 50% {
+    opacity: 1;
+  }
+  51%, 100% {
+    opacity: 0;
+  }
+}
+
+.marquee {
+  overflow: hidden;
+  white-space: nowrap;
+  width: 100%;
+}
+
+.marquee span {
+  display: inline-block;
+  animation: marquee 8s linear infinite;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.animate-on-scroll.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hover-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
